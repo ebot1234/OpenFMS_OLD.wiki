@@ -1,0 +1,1 @@
+The networking for OFMS is basically the same as the official FMS. OFMS uses VLANing which added more security and reliability to each teams network. 
