@@ -1,2 +1,1 @@
-Welcome to the OFMS, OpenFMS, WIKI Page. 
-Here you will find instructions on how to setup the FMS and what hardware we used to make this system possible.
+Welcome to OFMS. OpenFMS was originally created by Automation Direct in 2014 and then was discontinued until now. This version of OpenFMS is a re-implementation of the official FIRST FMS and uses the PLC technology from Automation Direct. For more setup info and more info on the FMS protocols used to communicate with the official FIRST driver stations and the networking hardware used for official events. 
