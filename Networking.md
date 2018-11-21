@@ -1,5 +1,8 @@
-The networking for OFMS is basically the same as the official FMS. OFMS uses VLANing which added more security and reliability to each teams network. The robots and driver station connections are controlled by using UDP and TCP sockets and packets. The model for the driver stations was from Team 254's Cheesy Arena FMS System used for Chezy Champs. The driver stations will broadcast their presence
-to OFMS by sending a connection request to OFMS and OFMS will send a connection established packet to the driver station to tell it that the FMS is now in control of the robot status bytes. OFMS will send the status packets to the driver station for the following modes: Enabled for Auto or Tele-Operated Modes, Disabled/Not Connected usually this will be before or after a match. The last one is ESTOP this will
-stop your robot by either you pushing the ESTOP button on the driver station shelf or if a field personal feels like the robot is unsafe. 
+## Scoring Table Networking
+The networking for the whole field is relayed back to the scoring table and constantly monitored by the FMS server. The main switch which is a Cisco layer 3 switch and is reconfigured at every match to allow only the six teams to compete without other teams interfering.
 
-The VLANing for OFMS works like the official FMS, each robot is on a different VLAN. The VLANs for OFMS are as follows Red Robots are on VLANs 10-30 and Blue on 40-60. The other parts of the FMS that are on VLANs are on VLAN 100. VLAN 100 is for the leds and PLC remote inputs and outputs. 
+## Station Control Cabinets
+The SCCs are under each driver station wall and house the PLC hardware for interfacing the team E-stops and the team signs. Each SCC has a managed switch to allow each driver station their own connection to the FMS without being slowed down by their other team next door. 
+
+## VLANs
+OpenFMS has the capability to use VLANing technology which allows each team their own local internet connection to FMS without interference. The VLANs get reset at every match by OpenFMS and the VLANs exist on a wired and wireless 2Gz side.
