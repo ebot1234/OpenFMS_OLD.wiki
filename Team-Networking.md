@@ -1,4 +1,4 @@
-## Team Radio Setup:
+## Radio Kiosk Setup:
 
 For robot radios to be discovered by OpenFMS you will need to reconfigure the radio just as you would for a competition. If you use OpenFMS for your event you need to install the 2019 version of the FRC Radio Configuration Software from [here](https://firstfrc.blob.core.windows.net/frc2019/Radio/FRC_Radio_Configuration_19_1_0.zip). Make sure you do uninstall the previous version it may cause undesirable effects. You will need to setup the utility for Off-season FMS Mode. How to do that go: Open the utility and there will be a message asking you to select a network interface use the Ethernet option and click okay. Next go to the tools tab and go down to the FMS Off-season Mode. Then a SSID message will pop up this is where you will need to make an SSID for the team radios. I use OpenFMS2019 as the SSID and I just change the year with the current year. The WPA key will need to be OFMS2019. The last step is to click the BW Limit button this will limit the bandwidth to 4 Mb/s which is what 2019 competitions use instead of the 7 Mb/s.
 
