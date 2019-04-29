@@ -1,8 +1,8 @@
-## Scoring Table Networking
-The networking for the whole field is relayed back to the scoring table and constantly monitored by the FMS server. The main switch which is a Cisco layer 3 switch and is reconfigured at every match to allow only the six teams to compete without other teams interfering.
-
+## Field Networking
+The network of the OpenFMS's field is a secure as the official field. The Main Scoring Switch is a Cisco Layer 3 Catalyst Switch is reconfigured each match for teams VLAN. Which allows OpenFMS to make sure that the teams network isn't bothered by outside sources or other teams. 
+ 
 ## Station Control Cabinets
 The SCCs are under each driver station wall and house the PLC hardware for interfacing the team E-stops and the team signs. Each SCC has a managed switch to allow each driver station their own connection to the FMS without being slowed down by their other team next door. 
 
 ## VLANs
-OpenFMS has the capability to use VLANing technology which allows each team their own local internet connection to FMS without interference. The VLANs get reset at every match by OpenFMS and the VLANs exist on a wired and wireless 2Gz side.
+OpenFMS has the capability to use VLANing technology which allows each team their own local internet connection to FMS without interference. The VLANs get reset at every match by OpenFMS and the VLANs exist on a wired and wireless 5Gz side.
